@@ -1,76 +1,368 @@
 {
   "region": "cn",
-  "fetchedAt": "2026-12-16T23:54:00.566Z",
-  "deviceType": {},
-  "os": {},
-  "browserFamily": {},
-  "botClass": {},
-  "aiBots": {},
+  "fetchedAt": "2026-12-17T05:21:13.290Z",
+  "deviceType": {
+    "desktop": 72.6761,
+    "mobile": 27.3239,
+    "other": 0.0001
+  },
+  "os": {
+    "WINDOWS": 50.6227,
+    "ANDROID": 21.5856,
+    "MACOSX": 10.8496,
+    "IOS": 8.5233,
+    "LINUX": 8.2555,
+    "CHROMEOS": 0.1632,
+    "SMART_TV": 0.0001
+  },
+  "browserFamily": {
+    "chrome": 76.63,
+    "safari": 9.3254,
+    "edge": 7.7092,
+    "firefox": 3.5496,
+    "ucbrowser": 2.6249,
+    "samsung": 0.1144,
+    "opera": 0.0378,
+    "yandex": 0.0077,
+    "brave": 0.001,
+    "coccoc": 0.0001
+  },
+  "botClass": {
+    "bot": 67.2499,
+    "human": 32.7501
+  },
+  "aiBots": {
+    "Bytespider": 81.8292,
+    "Bingbot": 16.7594,
+    "Googlebot": 0.8969,
+    "ClaudeBot": 0.1949,
+    "Applebot": 0.0701,
+    "PanguBot": 0.0508,
+    "iaskspider": 0.0469,
+    "Claude-SearchBot": 0.0354,
+    "Meta-ExternalAgent": 0.0315,
+    "other": 0.085
+  },
   "httpTrend": {
-    "timestamps": [],
-    "values": []
+    "timestamps": [
+      "2026-12-10T00:00:00Z",
+      "2026-12-11T00:00:00Z",
+      "2026-12-12T00:00:00Z",
+      "2026-12-13T00:00:00Z",
+      "2026-12-14T00:00:00Z",
+      "2026-12-15T00:00:00Z",
+      "2026-12-16T00:00:00Z"
+    ],
+    "values": [
+      0.965311,
+      1,
+      0.987455,
+      0.962841,
+      0.976058,
+      0.966538,
+      0.987953
+    ]
   },
   "netflowTrend": {
-    "timestamps": [],
-    "values": []
+    "timestamps": [
+      "2026-12-10T00:00:00Z",
+      "2026-12-11T00:00:00Z",
+      "2026-12-12T00:00:00Z",
+      "2026-12-13T00:00:00Z",
+      "2026-12-14T00:00:00Z",
+      "2026-12-15T00:00:00Z",
+      "2026-12-16T00:00:00Z"
+    ],
+    "values": [
+      0.949241,
+      0.968655,
+      0.990664,
+      1,
+      0.972676,
+      0.971126,
+      0.986956
+    ]
   },
-  "attackIndustry": {},
+  "attackIndustry": {
+    "Information Technology and Services": 28.2355,
+    "Computer Software": 26.9886,
+    "Research": 9.8769,
+    "Retail": 7.9493,
+    "Telecommunications": 2.9721,
+    "Internet": 1.8063,
+    "Information Services": 1.664,
+    "Hospitality": 1.6578,
+    "Gambling & Casinos": 1.5214,
+    "other": 17.3281
+  },
   "attackMitigation": {
-    "WAF": 58.5444,
-    "DDOS": 39.7301,
-    "ACCESS_RULES": 0.9742,
-    "IP_REPUTATION": 0.7512,
+    "WAF": 58.7144,
+    "DDOS": 39.5762,
+    "ACCESS_RULES": 0.981,
+    "IP_REPUTATION": 0.7285,
     "API_SHIELD": 0,
     "BOT_MANAGEMENT": 0,
     "DATA_LOSS_PREVENTION": 0
   },
   "iqi": {
     "bandwidth": {
-      "p25": 0,
-      "p50": 0,
-      "p75": 0
+      "p25": 2.163501,
+      "p50": 3.479072,
+      "p75": 6.555201
     },
     "latency": {
-      "p25": 0,
-      "p50": 0,
-      "p75": 0
+      "p25": 126.084697,
+      "p50": 179.331775,
+      "p75": 280.515667
     },
     "dns": {
-      "p25": 0,
-      "p50": 0,
-      "p75": 0
+      "p25": 16.753151,
+      "p50": 29.319166,
+      "p75": 63.300263
     }
   },
   "dnsTrend": {
-    "timestamps": [],
-    "values": []
+    "timestamps": [
+      "2026-12-10T00:00:00Z",
+      "2026-12-11T00:00:00Z",
+      "2026-12-12T00:00:00Z",
+      "2026-12-13T00:00:00Z",
+      "2026-12-14T00:00:00Z",
+      "2026-12-15T00:00:00Z",
+      "2026-12-16T00:00:00Z"
+    ],
+    "values": [
+      1,
+      0.989433,
+      0.971155,
+      0.974714,
+      0.98243,
+      0.979412,
+      0.969098
+    ]
   },
-  "dnsQueryType": {},
-  "dnsProtocol": {},
-  "l3Protocol": {},
-  "l3Vector": {},
-  "l3Industry": {},
+  "dnsQueryType": {
+    "A": 88.433,
+    "AAAA": 8.9338,
+    "HTTPS": 1.2078,
+    "PTR": 0.8024,
+    "TXT": 0.2508,
+    "DNSKEY": 0.1265,
+    "ANY": 0.054,
+    "SRV": 0.0421,
+    "CNAME": 0.0383,
+    "other": 0.1113
+  },
+  "dnsProtocol": {
+    "UDP": 94.3393,
+    "TCP": 3.032,
+    "TLS": 2.6092,
+    "HTTPS": 0.0195
+  },
+  "l3Protocol": {
+    "UDP": 71.6343,
+    "TCP": 28.0289,
+    "GRE": 0.1416,
+    "ICMP": 0.0016
+  },
+  "l3Vector": {
+    "Mirai (UDP) Flood": 62.7472,
+    "RST Flood": 21.6402,
+    "UDP Flood": 5.0444,
+    "ACK Flood": 5.0089,
+    "NTP Amplification": 2.7449,
+    "TCP Flood": 0.6884,
+    "SYN Flood": 0.4685,
+    "Bogon Flood": 0.3904,
+    "VSE Flood": 0.3616,
+    "other": 0.9056
+  },
+  "l3Industry": {
+    "Gaming": 65.9547,
+    "Entertainment": 21.6411,
+    "Professional Services": 9.0933,
+    "Computer Software": 3.0494,
+    "Gambling & Casinos": 0.1738,
+    "Information Technology and Services": 0.0857,
+    "Cryptocurrency": 0.001,
+    "Internet": 0.0008,
+    "Education Management": 0.0001,
+    "other": 0.0001
+  },
   "l3Trend": {
-    "timestamps": [],
-    "values": []
+    "timestamps": [
+      "2026-12-10T00:00:00Z",
+      "2026-12-11T00:00:00Z",
+      "2026-12-12T00:00:00Z",
+      "2026-12-13T00:00:00Z",
+      "2026-12-14T00:00:00Z",
+      "2026-12-15T00:00:00Z",
+      "2026-12-16T00:00:00Z"
+    ],
+    "values": [
+      0.097609,
+      1,
+      0.056446,
+      0.053624,
+      0.228763,
+      0.145522,
+      0.18456
+    ]
   },
   "bgpTrend": {
-    "timestamps": [],
-    "values": []
+    "timestamps": [
+      "2026-12-10T00:00:00Z",
+      "2026-12-11T00:00:00Z",
+      "2026-12-12T00:00:00Z",
+      "2026-12-13T00:00:00Z",
+      "2026-12-14T00:00:00Z",
+      "2026-12-15T00:00:00Z",
+      "2026-12-16T00:00:00Z",
+      "2026-12-17T00:00:00Z"
+    ],
+    "values": [
+      4922090827,
+      3803544276,
+      2483743637,
+      2669609679,
+      3221969016,
+      3791176100,
+      3739370803,
+      486079239
+    ]
   },
-  "bgpHijacks": [],
+  "bgpHijacks": [
+    {
+      "id": "hijack-178274",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS132203 (Shenzhen Tencent Computer Systems Company Limited)",
+      "startDate": "2026-12-17T03:32:12.706",
+      "endDate": "2026-12-17T03:32:12.758",
+      "locations": [
+        "CN",
+        "CN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:8",
+      "scope": "120.53.52.0/23, 121.4.4.0/22",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    }
+  ],
   "bgpLeaks": [],
   "email": {
-    "spam": {},
-    "malicious": {},
-    "spoof": {},
-    "threatCategory": {},
-    "arc": {},
-    "dkim": {},
-    "dmarc": {},
-    "spf": {}
+    "spam": {
+      "NOT_SPAM": 96.3874,
+      "SPAM": 3.6126
+    },
+    "malicious": {
+      "NOT_MALICIOUS": 94.5374,
+      "MALICIOUS": 5.4626
+    },
+    "spoof": {
+      "NOT_SPOOF": 90.7267,
+      "SPOOF": 9.2733
+    },
+    "threatCategory": {
+      "Link": 80.5862,
+      "IPReputation": 71.9177,
+      "Scam": 69.8748,
+      "DomainReputation": 36.8024,
+      "IdentityDeception": 32.1927,
+      "BrandImpersonation": 28.5043,
+      "DomainAge": 20.6756,
+      "ASNReputation": 10.249,
+      "CredentialHarvester": 9.6214,
+      "AccountImpersonation": 8.1527,
+      "DomainImpersonation": 7.2172,
+      "CustomerConfiguration": 5.0131,
+      "FingerprintMatch": 4.4418,
+      "FileSharing": 2.6313,
+      "FreeEmail": 2.2929,
+      "StructureMatch": 2.1537,
+      "Attachment": 2.0764,
+      "AccountCompromise": 1.8771,
+      "VoicePhishing": 1.2663,
+      "Spam": 0.9971,
+      "NameImpersonation": 0.8809,
+      "InformationStealer": 0.6601,
+      "BEC": 0.6227,
+      "Extortion": 0.4716,
+      "Downloader": 0.4467,
+      "Dropper": 0.4342,
+      "Financial": 0.4033,
+      "SalesOutreach": 0.4013,
+      "FreeDomain": 0.3248,
+      "CalendarPhishing": 0.2734,
+      "InvoiceCompromise": 0.2534,
+      "IPBehavior": 0.2265,
+      "EncryptedAttachment": 0.216,
+      "EmailAddressReputation": 0.1296,
+      "BECType1": 0.1227,
+      "TargetDevelopment": 0.1192,
+      "ThreadHijack": 0.0848,
+      "AcademicJournal": 0.0636,
+      "PreviousDetection": 0.0536,
+      "RequestedDetection": 0.0451,
+      "QRCode": 0.0434,
+      "EncryptedEmail": 0.0377,
+      "URLShortener": 0.0323,
+      "DGA": 0.0259,
+      "CommandExecution": 0.0256,
+      "DomainBehavior": 0.0057,
+      "SandboxEvasion": 0.0027,
+      "Ransomware": 0.0023,
+      "BECType2": 0.0022,
+      "BECType4": 0.0013,
+      "Backdoor": 0.0006,
+      "Exploit": 0.0003,
+      "Adult": 0.0003,
+      "NameserverReputation": 0.0001,
+      "Fear": 0.0001
+    },
+    "arc": {
+      "NONE": 69.857,
+      "PASS": 29.5541,
+      "FAIL": 0.589
+    },
+    "dkim": {
+      "PASS": 92.9108,
+      "NONE": 6.2455,
+      "FAIL": 0.8437
+    },
+    "dmarc": {
+      "PASS": 92.4025,
+      "FAIL": 4.1575,
+      "NONE": 3.44
+    },
+    "spf": {
+      "PASS": 82.4073,
+      "FAIL": 14.6013,
+      "NONE": 2.9915
+    }
   },
-  "events": [],
+  "events": [
+    {
+      "id": "hijack-178274",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS132203 (Shenzhen Tencent Computer Systems Company Limited)",
+      "startDate": "2026-12-17T03:32:12.706",
+      "endDate": "2026-12-17T03:32:12.758",
+      "locations": [
+        "CN",
+        "CN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:8",
+      "scope": "120.53.52.0/23, 121.4.4.0/22",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    }
+  ],
   "topDomains": [
     {
       "rank": 1,
@@ -83,16 +375,16 @@
     },
     {
       "rank": 2,
-      "domain": "douyincdn.com",
+      "domain": "qq.com",
       "categories": [
-        "Content Servers"
+        "News & Media"
       ]
     },
     {
       "rank": 3,
-      "domain": "qq.com",
+      "domain": "douyincdn.com",
       "categories": [
-        "News & Media"
+        "Content Servers"
       ]
     },
     {
@@ -111,17 +403,17 @@
     },
     {
       "rank": 6,
-      "domain": "microsoft.com",
+      "domain": "zijieapi.com",
       "categories": [
-        "Information Technology",
-        "Business"
+        "Content Servers"
       ]
     },
     {
       "rank": 7,
-      "domain": "zijieapi.com",
+      "domain": "microsoft.com",
       "categories": [
-        "Content Servers"
+        "Information Technology",
+        "Business"
       ]
     },
     {
@@ -140,28 +432,13 @@
     },
     {
       "rank": 10,
-      "domain": "doubao.com",
-      "categories": [
-        "Artificial Intelligence",
-        "Chat"
-      ]
-    },
-    {
-      "rank": 11,
       "domain": "xiaohongshu.com",
       "categories": [
         "Video Streaming"
       ]
     },
     {
-      "rank": 12,
-      "domain": "volcfcdndvs.com",
-      "categories": [
-        "Content Servers"
-      ]
-    },
-    {
-      "rank": 13,
+      "rank": 11,
       "domain": "googleapis.com",
       "categories": [
         "Information Technology",
@@ -169,45 +446,60 @@
       ]
     },
     {
-      "rank": 14,
-      "domain": "taobao.com",
+      "rank": 12,
+      "domain": "doubao.com",
       "categories": [
-        "Ecommerce"
+        "Artificial Intelligence",
+        "Chat"
       ]
     },
     {
-      "rank": 15,
+      "rank": 13,
+      "domain": "volcfcdndvs.com",
+      "categories": [
+        "Content Servers"
+      ]
+    },
+    {
+      "rank": 14,
       "domain": "bytedance.com",
       "categories": [
         "Business"
       ]
     },
     {
-      "rank": 16,
-      "domain": "aliyuncs.com",
+      "rank": 15,
+      "domain": "taobao.com",
       "categories": [
-        "Content Servers"
+        "Ecommerce"
+      ]
+    },
+    {
+      "rank": 16,
+      "domain": "tencent.com",
+      "categories": [
+        "Technology"
       ]
     },
     {
       "rank": 17,
-      "domain": "xhscdn.com",
-      "categories": [
-        "Content Servers"
-      ]
-    },
-    {
-      "rank": 18,
       "domain": "douyinvod.com",
       "categories": [
         "Content Servers"
       ]
     },
     {
-      "rank": 19,
-      "domain": "tencent.com",
+      "rank": 18,
+      "domain": "xhscdn.com",
       "categories": [
-        "Technology"
+        "Content Servers"
+      ]
+    },
+    {
+      "rank": 19,
+      "domain": "aliyuncs.com",
+      "categories": [
+        "Content Servers"
       ]
     },
     {

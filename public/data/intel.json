@@ -1,7 +1,67 @@
 {
-  "fetchedAt": "2026-12-25T05:23:31.618Z",
+  "fetchedAt": "2026-12-25T13:24:31.978Z",
   "outages": [],
   "anomalies": [
+    {
+      "id": "cc6872d3-608d-4a15-b3d9-eea8700b7fad",
+      "kind": "anomaly",
+      "eventType": "TRAFFIC_ANOMALY",
+      "description": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+      "startDate": "2026-12-25T11:15:00Z",
+      "endDate": null,
+      "locations": [],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "AS",
+      "scope": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+      "linkedUrl": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "d53c299a-c6c4-4de4-a9d1-c01c375bb8ad",
+      "kind": "anomaly",
+      "eventType": "TRAFFIC_ANOMALY",
+      "description": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+      "startDate": "2026-12-25T10:45:00Z",
+      "endDate": null,
+      "locations": [],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "AS",
+      "scope": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+      "linkedUrl": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "b2410811-4feb-42e6-bbd6-ab84340d125d",
+      "kind": "anomaly",
+      "eventType": "TRAFFIC_ANOMALY",
+      "description": "TELECOM ARGENTINA",
+      "startDate": "2026-12-25T10:30:00Z",
+      "endDate": null,
+      "locations": [],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "AS",
+      "scope": "TELECOM ARGENTINA",
+      "linkedUrl": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "0e403c6b-3d15-4a06-aaee-4d852aa8aab5",
+      "kind": "anomaly",
+      "eventType": "TRAFFIC_ANOMALY",
+      "description": "SKYBB-AS-AP",
+      "startDate": "2026-12-25T06:45:00Z",
+      "endDate": null,
+      "locations": [],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "AS",
+      "scope": "SKYBB-AS-AP",
+      "linkedUrl": null,
+      "status": "UNVERIFIED"
+    },
     {
       "id": "546a06fc-c58e-4182-bb75-a4521ab33557",
       "kind": "anomaly",
@@ -137,6 +197,348 @@
   ],
   "bgpHijacks": [
     {
+      "id": "hijack-179457",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS265080 (AD TELECOM)",
+      "startDate": "2026-12-25T12:41:07.418",
+      "endDate": "2026-12-25T12:41:07.418",
+      "locations": [
+        "BR",
+        "BR"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:8",
+      "scope": "45.180.35.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179455",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS211251 (A1 Internet BV)",
+      "startDate": "2026-12-25T12:37:30.233",
+      "endDate": "2026-12-25T12:37:30.233",
+      "locations": [
+        "NL",
+        "NL"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:8",
+      "scope": "213.171.70.0/23",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179453",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS1031 (PEER 1031 LLC)",
+      "startDate": "2026-12-25T12:04:02.135",
+      "endDate": "2026-12-25T12:13:55.643",
+      "locations": [
+        "NULL",
+        "US"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "2607:1640:74::/48",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179448",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS5089 (Virgin Media Limited)",
+      "startDate": "2026-12-25T11:16:51.223",
+      "endDate": "2026-12-25T12:10:06.470",
+      "locations": [
+        "GB",
+        "US"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:2",
+      "scope": "82.21.76.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179447",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS36224 (HCL AMERICA INC)",
+      "startDate": "2026-12-25T11:05:04.441",
+      "endDate": "2026-12-25T11:05:04.441",
+      "locations": [
+        "US",
+        "DE"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "185.161.82.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179445",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS212895 (Johannes Ernst)",
+      "startDate": "2026-12-25T10:38:34.669",
+      "endDate": "2026-12-25T10:38:34.669",
+      "locations": [
+        "DE",
+        "CH"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:6",
+      "scope": "2a0f:85c1:d37::/48",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179437",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS12586 (GHOSTnet GmbH)",
+      "startDate": "2026-12-25T09:50:50.391",
+      "endDate": "2026-12-25T09:50:50.391",
+      "locations": [
+        "DE",
+        "US"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:2",
+      "scope": "5.175.229.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179436",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS199163 (DATAGROUP Operations GmbH)",
+      "startDate": "2026-12-25T09:50:44.874",
+      "endDate": "2026-12-25T09:50:44.874",
+      "locations": [
+        "DE",
+        "DE"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:2",
+      "scope": "185.121.68.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179438",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS16276 (OVH SAS)",
+      "startDate": "2026-12-25T09:50:44.864",
+      "endDate": "2026-12-25T09:50:44.864",
+      "locations": [
+        "FR",
+        "DE"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:12",
+      "scope": "5.231.88.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179435",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS59011 (Beijing Yunlin Network Technology Co.,Ltd.)",
+      "startDate": "2026-12-25T09:44:59.057",
+      "endDate": "2026-12-25T10:16:27.759",
+      "locations": [
+        "CN",
+        "CN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:8",
+      "scope": "110.40.14.0/23, 110.40.16.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179433",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS4538 (China Education and Research Network Center)",
+      "startDate": "2026-12-25T09:29:09.913",
+      "endDate": "2026-12-25T10:39:35.022",
+      "locations": [
+        "CN",
+        "CN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "103.252.172.0/22",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179431",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS30943 (ZAO Web Hosting)",
+      "startDate": "2026-12-25T08:55:58.566",
+      "endDate": "2026-12-25T08:55:58.743",
+      "locations": [
+        "RU",
+        "RU"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:8",
+      "scope": "185.67.164.0/24, 185.67.165.0/24, 185.67.166.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179428",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS40676 (Psychz Networks)",
+      "startDate": "2026-12-25T08:48:53.733",
+      "endDate": "2026-12-25T09:03:13.106",
+      "locations": [
+        "US",
+        "CN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:8",
+      "scope": "209.92.177.0/24, 209.92.179.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179429",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS12668 (LLC \"KomTehCentr\")",
+      "startDate": "2026-12-25T08:48:09.342",
+      "endDate": "2026-12-25T10:19:29.268",
+      "locations": [
+        "RU",
+        "RU"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "91.199.26.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179430",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS41465 (Limited Liability Company VolgoGazTelecom)",
+      "startDate": "2026-12-25T08:48:08.313",
+      "endDate": "2026-12-25T08:48:08.351",
+      "locations": [
+        "RU",
+        "RU"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "194.190.143.0/24, 194.226.136.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179421",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS57494 (Adman LLC)",
+      "startDate": "2026-12-25T07:34:24.148",
+      "endDate": "2026-12-25T08:21:50.775",
+      "locations": [
+        "RU",
+        "RU"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "82.147.80.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179419",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS51408 (OOO Sirius-Project)",
+      "startDate": "2026-12-25T07:19:38.640",
+      "endDate": "2026-12-25T07:19:59.463",
+      "locations": [
+        "RU",
+        "RU"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:12",
+      "scope": "62.76.74.0/24, 62.76.75.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179418",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS49556 (Web Dadeh Paydar Co (Ltd))",
+      "startDate": "2026-12-25T07:05:59.318",
+      "endDate": "2026-12-25T07:05:59.318",
+      "locations": [
+        "NULL",
+        "IR"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "85.8.232.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179414",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS56913 (CoChen Technology LTD.)",
+      "startDate": "2026-12-25T06:21:57.301",
+      "endDate": "2026-12-25T06:21:57.301",
+      "locations": [
+        "NULL",
+        "US"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:10",
+      "scope": "84.75.217.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
       "id": "hijack-179409",
       "kind": "bgp_hijack",
       "eventType": "BGP_HIJACK",
@@ -153,728 +555,386 @@
       "scope": "45.65.56.0/23",
       "linkedUrl": null,
       "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179408",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS2764 (AAPT Limited)",
-      "startDate": "2026-12-25T03:35:33.338",
-      "endDate": "2026-12-25T03:35:33.338",
-      "locations": [
-        "AU",
-        "AU"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:8",
-      "scope": "103.126.168.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179407",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS203061 (UAB code200)",
-      "startDate": "2026-12-25T03:25:49.459",
-      "endDate": "2026-12-25T03:25:49.459",
-      "locations": [
-        "LT",
-        "DE"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:2",
-      "scope": "91.204.48.0/23",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179405",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS201776 (Miranda-Media Ltd)",
-      "startDate": "2026-12-25T03:18:31.487",
-      "endDate": "2026-12-25T03:33:30.631",
-      "locations": [
-        "RU",
-        "UA"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:12",
-      "scope": "195.69.200.0/22",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179404",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS213058 (Private Internet Hosting LTD)",
-      "startDate": "2026-12-25T03:14:03.473",
-      "endDate": "2026-12-25T03:14:03.473",
-      "locations": [
-        "RU",
-        "IN"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:8",
-      "scope": "155.117.157.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179403",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS50845 (VeriFone Systems France SAS)",
-      "startDate": "2026-12-25T02:46:32.137",
-      "endDate": "2026-12-25T03:38:46.243",
-      "locations": [
-        "FR",
-        "DE"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:4",
-      "scope": "194.54.0.0/24, 194.54.1.0/24, 194.54.2.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179401",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS209533 (iFog GmbH)",
-      "startDate": "2026-12-25T01:29:58.950",
-      "endDate": "2026-12-25T01:29:58.950",
-      "locations": [
-        "CH",
-        "DE"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:6",
-      "scope": "2a0f:85c1:d37::/48",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179400",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS58553 (PT 3D Tech)",
-      "startDate": "2026-12-25T01:02:36.078",
-      "endDate": "2026-12-25T03:15:35.714",
-      "locations": [
-        "ID",
-        "ID"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:8",
-      "scope": "103.162.114.0/23, 103.162.238.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179399",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS7552 (Viettel Group)",
-      "startDate": "2026-12-25T00:31:16.449",
-      "endDate": "2026-12-25T01:17:29.245",
-      "locations": [
-        "VN",
-        "VN"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:12",
-      "scope": "2001:df0:6480::/48",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179396",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS136725 (Chen Jitong)",
-      "startDate": "2026-12-25T00:23:32.346",
-      "endDate": "2026-12-25T00:23:32.346",
-      "locations": [
-        "CN",
-        "NO"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:8",
-      "scope": "82.29.98.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179391",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS44559 (IT HOSTLINE LTD)",
-      "startDate": "2026-12-24T23:30:40.476",
-      "endDate": "2026-12-25T02:49:37.644",
-      "locations": [
-        "IL",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:10",
-      "scope": "23.230.88.0/24, 23.230.113.0/24, 23.230.153.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179385",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS21859 (Zenlayer Inc)",
-      "startDate": "2026-12-24T22:27:50.399",
-      "endDate": "2026-12-24T22:29:21.589",
-      "locations": [
-        "US",
-        "GB"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:4",
-      "scope": "103.249.105.0/24, 202.58.107.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179384",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS41439 (Mobitel sh.p.k.)",
-      "startDate": "2026-12-24T21:06:50.688",
-      "endDate": "2026-12-24T21:07:16.973",
-      "locations": [
-        "AL",
-        "AL"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:4",
-      "scope": "2a04:49c0::/32",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179383",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS9198 (JSC Kazakhtelecom)",
-      "startDate": "2026-12-24T20:25:38.460",
-      "endDate": "2026-12-24T20:25:38.460",
-      "locations": [
-        "KZ",
-        "KZ"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:4",
-      "scope": "212.154.178.0/24, 212.154.196.0/22, 212.154.200.0/22",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179381",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS398781 (OCULUS NETWORKS INC)",
-      "startDate": "2026-12-24T19:45:00.955",
-      "endDate": "2026-12-24T19:45:00.955",
-      "locations": [
-        "US",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:8",
-      "scope": "188.240.83.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179380",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS5650 (Frontier Communications of America, Inc.)",
-      "startDate": "2026-12-24T19:31:42.878",
-      "endDate": "2026-12-25T02:45:23.210",
-      "locations": [
-        "US",
-        "DE"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:10",
-      "scope": "62.144.50.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179379",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS211251 (A1 Internet BV)",
-      "startDate": "2026-12-24T18:57:58.927",
-      "endDate": "2026-12-24T18:57:58.927",
-      "locations": [
-        "NL",
-        "NL"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:8",
-      "scope": "213.171.70.0/23",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179378",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS55803 (Hostopia Australia Web Pty Ltd)",
-      "startDate": "2026-12-24T18:38:27.545",
-      "endDate": "2026-12-24T18:38:27.545",
-      "locations": [
-        "AU",
-        "GB"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:2",
-      "scope": "203.24.117.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179376",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS6453 (TATA COMMUNICATIONS (AMERICA) INC)",
-      "startDate": "2026-12-24T18:29:41.402",
-      "endDate": "2026-12-24T18:30:15.733",
-      "locations": [
-        "US",
-        "BH"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:12",
-      "scope": "193.188.123.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179368",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS7381 (BroadbandONE, LLC)",
-      "startDate": "2026-12-24T17:04:09.134",
-      "endDate": "2026-12-24T17:35:02.054",
-      "locations": [
-        "US",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:4",
-      "scope": "66.45.100.0/23",
-      "linkedUrl": null,
-      "status": "ACTIVE"
     }
   ],
   "bgpLeaks": [
     {
-      "id": "leak-710666",
+      "id": "leak-711105",
       "kind": "bgp_leak",
       "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS15191 (Western Independent Networks, Inc.)",
-      "startDate": "2026-12-25T04:38:09",
-      "endDate": "2026-12-25T04:38:56",
+      "description": "路由泄漏 AS215828 (Tizian Maxime Weigt trading as \"TMW Global Networks\")",
+      "startDate": "2026-12-25T12:36:59",
+      "endDate": "2026-12-25T12:37:00",
       "locations": [
-        "US",
-        "US",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:7",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710661",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS48957 (Joint Ukrainian American Enterprise \"Telecommunications Resource Center\" ltd)",
-      "startDate": "2026-12-25T04:16:54",
-      "endDate": "2026-12-25T04:16:54",
-      "locations": [
-        "US",
-        "UA",
-        "UA"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710660",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS139648 (CloudNX)",
-      "startDate": "2026-12-25T04:12:34",
-      "endDate": "2026-12-25T04:12:34",
-      "locations": [
-        "HK",
-        "KR",
-        "KR"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710659",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS138965 (Streamtech Systems Technologies Inc.)",
-      "startDate": "2026-12-25T04:01:49",
-      "endDate": "2026-12-25T04:01:49",
-      "locations": [
-        "HK",
-        "PH",
-        "PH"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710654",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS12252 (America Movil Peru S.A.C.)",
-      "startDate": "2026-12-25T03:53:33",
-      "endDate": "2026-12-25T03:54:23",
-      "locations": [
-        "US",
-        "PE",
-        "ES"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710651",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS328718 (ANYCONNECT- Tecnologias e Telecomunicações S.A)",
-      "startDate": "2026-12-25T03:42:04",
-      "endDate": "2026-12-25T03:46:04",
-      "locations": [
-        "AO",
-        "AO",
-        "AO"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710639",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS25145 (TEKNOTEL TELEKOMUNIKASYON SANAYI VE TICARET A.S.)",
-      "startDate": "2026-12-25T02:36:19",
-      "endDate": "2026-12-25T02:36:34",
-      "locations": [
-        "TR",
-        "TR",
-        "TR"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710638",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS3255 (State Enterprise Scientific and Telecommunication Centre \"Ukrainian Academic and Research Network\" of the Institute for Condensed Matter Physics of the National Academy of Science of Ukraine (UARNet))",
-      "startDate": "2026-12-25T02:20:17",
-      "endDate": "2026-12-25T02:20:17",
-      "locations": [
-        "US",
-        "UA",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710637",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS3255 (State Enterprise Scientific and Telecommunication Centre \"Ukrainian Academic and Research Network\" of the Institute for Condensed Matter Physics of the National Academy of Science of Ukraine (UARNet))",
-      "startDate": "2026-12-25T02:20:15",
-      "endDate": "2026-12-25T02:20:18",
-      "locations": [
-        "UA",
-        "US",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710636",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS57814 (Cloud 9 Ltd.)",
-      "startDate": "2026-12-25T02:10:38",
-      "endDate": "2026-12-25T02:10:38",
-      "locations": [
-        "GB",
-        "GE",
-        "GE"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710634",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS136975 (Next Tier Trading Company Limited)",
-      "startDate": "2026-12-25T01:49:45",
-      "endDate": "2026-12-25T01:49:45",
-      "locations": [
-        "US",
-        "TH",
-        "MM"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710627",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS208821 (DURU INTERNET VE BILISIM TEKNOLOJILERI SANAYI TICARET LIMITED SIRKETI)",
-      "startDate": "2026-12-25T01:22:23",
-      "endDate": "2026-12-25T02:37:49",
-      "locations": [
-        "TR",
-        "TR",
-        "TR"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:4",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710619",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS64049 (Reliance Jio Infocomm Pte.Ltd)",
-      "startDate": "2026-12-25T00:47:23",
-      "endDate": "2026-12-25T02:39:21",
-      "locations": [
-        "US",
-        "US",
-        "SG"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:5",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710599",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS11172 (Alestra, S. de R.L. de C.V.)",
-      "startDate": "2026-12-25T00:14:56",
-      "endDate": "2026-12-25T00:14:56",
-      "locations": [
-        "SE",
-        "MX",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710598",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS269335 (SUPORT TELECOM LTDA)",
-      "startDate": "2026-12-25T00:10:24",
-      "endDate": "2026-12-25T01:51:31",
-      "locations": [
-        "US",
-        "BR",
-        "BR"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710602",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS29614 (Ghana Telecommunications Company Limited)",
-      "startDate": "2026-12-25T00:05:20",
-      "endDate": "2026-12-25T04:07:01",
-      "locations": [
-        "PT",
-        "GH",
-        "AO"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710580",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS9038 (Batelco Jordan)",
-      "startDate": "2026-12-24T23:04:31",
-      "endDate": "2026-12-24T23:05:07",
-      "locations": [
-        "US",
-        "US",
-        "JO"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710570",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS209625 (Redcluster LTD)",
-      "startDate": "2026-12-24T22:27:19",
-      "endDate": "2026-12-25T04:32:52",
-      "locations": [
-        "SE",
-        "BG",
-        "CY"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710567",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS264120 (G20 Telecomunicacoes Ltda)",
-      "startDate": "2026-12-24T22:02:28",
-      "endDate": "2026-12-24T22:07:22",
-      "locations": [
-        "BR",
-        "BR",
-        "BR"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710565",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS9927 (PhilCom Corporation)",
-      "startDate": "2026-12-24T21:51:38",
-      "endDate": "2026-12-24T21:51:43",
-      "locations": [
-        "PH",
-        "HK",
-        "PH"
+        "SI",
+        "AT",
+        "DE"
       ],
       "locationNames": [],
       "outageCause": null,
       "outageType": "type:1",
       "scope": "prefixes:2",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711103",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS263946 (HIGH CONNECT REDES DE TELECOMUNICACOES LTDA)",
+      "startDate": "2026-12-25T12:31:58",
+      "endDate": "2026-12-25T12:59:09",
+      "locations": [
+        "BR",
+        "BR",
+        "BR"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:3",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711102",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS140171 (Reis Network Solutions)",
+      "startDate": "2026-12-25T12:31:58",
+      "endDate": "2026-12-25T12:59:09",
+      "locations": [
+        "IN",
+        "IN",
+        "IN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711092",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS215205 (Olimplan sp. z o. o.)",
+      "startDate": "2026-12-25T12:27:06",
+      "endDate": "2026-12-25T12:27:06",
+      "locations": [
+        "PL",
+        "PL",
+        "PL"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711091",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS58495 (PT. PARSAORAN GLOBAL DATATRANS - NAP)",
+      "startDate": "2026-12-25T12:18:28",
+      "endDate": "2026-12-25T12:55:49",
+      "locations": [
+        "ID",
+        "ID",
+        "ID"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:2",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711086",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS20406 (Braslink Network Inc)",
+      "startDate": "2026-12-25T12:15:30",
+      "endDate": "2026-12-25T12:15:30",
+      "locations": [
+        "US",
+        "US",
+        "BR"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711082",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS201986 (Arpinet LLC)",
+      "startDate": "2026-12-25T12:15:15",
+      "endDate": "2026-12-25T12:15:15",
+      "locations": [
+        "GB",
+        "AM",
+        "AM"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711022",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS197603 (Transtema Fiberdata AB)",
+      "startDate": "2026-12-25T12:14:58",
+      "endDate": "2026-12-25T12:14:58",
+      "locations": [
+        "EU",
+        "SE",
+        "SE"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711064",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS262498 (Sudoeste Fibra)",
+      "startDate": "2026-12-25T12:14:33",
+      "endDate": "2026-12-25T12:14:33",
+      "locations": [
+        "BR",
+        "BR",
+        "BR"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:6",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711024",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS203489 (WiMore S.r.l.)",
+      "startDate": "2026-12-25T12:14:08",
+      "endDate": "2026-12-25T12:14:08",
+      "locations": [
+        "IT",
+        "GB",
+        "IT"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711070",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS48728 (Vodafone Qatar P.Q.S.C)",
+      "startDate": "2026-12-25T12:13:50",
+      "endDate": "2026-12-25T12:13:50",
+      "locations": [
+        "AE",
+        "SA",
+        "QA"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711032",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS39824 (JSC Alma Telecommunications)",
+      "startDate": "2026-12-25T12:13:39",
+      "endDate": "2026-12-25T12:13:39",
+      "locations": [
+        "KZ",
+        "KZ",
+        "KZ"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711019",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS51248 (Host-Telecom.com s.r.o.)",
+      "startDate": "2026-12-25T12:11:57",
+      "endDate": "2026-12-25T12:12:50",
+      "locations": [
+        "US",
+        "GB",
+        "CZ"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-710997",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS49056 (Inel Internacional Dooel Kavadarci)",
+      "startDate": "2026-12-25T11:42:37",
+      "endDate": "2026-12-25T12:17:22",
+      "locations": [
+        "MK",
+        "MK",
+        "MK"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-710999",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS200899 (INTERSPACE DOOEL Skopje)",
+      "startDate": "2026-12-25T11:41:53",
+      "endDate": "2026-12-25T11:42:14",
+      "locations": [
+        "SE",
+        "SI",
+        "MK"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-710986",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS327924 (EXCELSIMO NETWORKS LIMITED)",
+      "startDate": "2026-12-25T11:20:23",
+      "endDate": "2026-12-25T11:20:37",
+      "locations": [
+        "ZA",
+        "MU",
+        "NG"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-710981",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS215828 (Tizian Maxime Weigt trading as \"TMW Global Networks\")",
+      "startDate": "2026-12-25T11:18:39",
+      "endDate": "2026-12-25T12:55:43",
+      "locations": [
+        "US",
+        "DE",
+        "DE"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:2",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-710962",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS140641 (YOTTA NETWORK SERVICES PRIVATE LIMITED)",
+      "startDate": "2026-12-25T10:34:13",
+      "endDate": "2026-12-25T10:35:57",
+      "locations": [
+        "IN",
+        "IN",
+        "IN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-710961",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS45815 (ESDS Software Solution Limited.)",
+      "startDate": "2026-12-25T10:33:49",
+      "endDate": "2026-12-25T10:57:10",
+      "locations": [
+        "IN",
+        "IN",
+        "IN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:2",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-710953",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS206446 (CLOUD LEASE Ltd)",
+      "startDate": "2026-12-25T10:19:18",
+      "endDate": "2026-12-25T10:19:18",
+      "locations": [
+        "IL",
+        "IL",
+        "IL"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
       "linkedUrl": null,
       "status": "ONGOING"
     }
@@ -898,102 +958,884 @@
       2558798533,
       2450392815,
       2187235710,
-      253176148
+      892314800
     ]
   },
   "email": {
     "spam": {
-      "NOT_SPAM": 96.3485,
-      "SPAM": 3.6515
+      "NOT_SPAM": 96.3454,
+      "SPAM": 3.6546
     },
     "malicious": {
-      "NOT_MALICIOUS": 93.9866,
-      "MALICIOUS": 6.0134
+      "NOT_MALICIOUS": 93.9255,
+      "MALICIOUS": 6.0745
     },
     "spoof": {
-      "NOT_SPOOF": 90.2106,
-      "SPOOF": 9.7894
+      "NOT_SPOOF": 90.1484,
+      "SPOOF": 9.8516
     },
     "threatCategory": {
-      "Link": 78.1496,
-      "Scam": 69.0619,
-      "IPReputation": 68.8105,
-      "DomainReputation": 32.1466,
-      "IdentityDeception": 26.5555,
-      "BrandImpersonation": 22.4353,
-      "DomainAge": 15.9111,
-      "ASNReputation": 10.7061,
-      "AccountImpersonation": 9.1756,
-      "CredentialHarvester": 7.3671,
-      "Extortion": 5.8848,
-      "DomainImpersonation": 4.8705,
-      "CustomerConfiguration": 3.443,
-      "FileSharing": 3.0061,
-      "FreeEmail": 2.1864,
-      "FingerprintMatch": 2.08,
-      "Attachment": 1.7295,
-      "AccountCompromise": 1.6151,
-      "StructureMatch": 1.5336,
-      "Spam": 1.2679,
-      "BEC": 0.8177,
-      "Financial": 0.7867,
-      "VoicePhishing": 0.7322,
-      "InformationStealer": 0.511,
-      "NameImpersonation": 0.5094,
-      "EncryptedAttachment": 0.4369,
-      "Downloader": 0.4093,
-      "Dropper": 0.3979,
-      "FreeDomain": 0.3243,
-      "SalesOutreach": 0.3044,
-      "CalendarPhishing": 0.1841,
-      "IPBehavior": 0.133,
-      "EncryptedEmail": 0.126,
-      "BECType1": 0.1036,
-      "TargetDevelopment": 0.0964,
-      "InvoiceCompromise": 0.0535,
-      "AcademicJournal": 0.0512,
-      "EmailAddressReputation": 0.0474,
-      "NameserverReputation": 0.0463,
-      "ThreadHijack": 0.0347,
-      "URLShortener": 0.0279,
-      "PreviousDetection": 0.0263,
-      "RequestedDetection": 0.0184,
-      "CommandExecution": 0.0182,
-      "DGA": 0.009,
+      "Link": 77.2943,
+      "IPReputation": 68.4528,
+      "Scam": 68.2488,
+      "DomainReputation": 31.9065,
+      "IdentityDeception": 25.9452,
+      "BrandImpersonation": 21.8535,
+      "DomainAge": 15.8232,
+      "ASNReputation": 10.8397,
+      "AccountImpersonation": 8.9231,
+      "CredentialHarvester": 7.1369,
+      "Extortion": 7.0584,
+      "DomainImpersonation": 4.7463,
+      "CustomerConfiguration": 3.3593,
+      "FileSharing": 2.916,
+      "FreeEmail": 2.18,
+      "FingerprintMatch": 1.943,
+      "Attachment": 1.6749,
+      "AccountCompromise": 1.5155,
+      "StructureMatch": 1.4901,
+      "Spam": 1.274,
+      "BEC": 0.8152,
+      "Financial": 0.7747,
+      "VoicePhishing": 0.7169,
+      "NameImpersonation": 0.5148,
+      "EncryptedAttachment": 0.4225,
+      "InformationStealer": 0.4096,
+      "Downloader": 0.3834,
+      "Dropper": 0.3779,
+      "FreeDomain": 0.3278,
+      "SalesOutreach": 0.3073,
+      "CalendarPhishing": 0.1837,
+      "IPBehavior": 0.1346,
+      "EncryptedEmail": 0.1203,
+      "BECType1": 0.1073,
+      "TargetDevelopment": 0.0951,
+      "AcademicJournal": 0.0524,
+      "InvoiceCompromise": 0.0517,
+      "EmailAddressReputation": 0.0469,
+      "NameserverReputation": 0.0468,
+      "ThreadHijack": 0.0349,
+      "URLShortener": 0.0277,
+      "PreviousDetection": 0.0245,
+      "CommandExecution": 0.018,
+      "RequestedDetection": 0.0167,
+      "DGA": 0.0093,
       "Backdoor": 0.0073,
       "DomainBehavior": 0.0066,
       "SandboxEvasion": 0.0049,
-      "QRCode": 0.0031,
-      "Ransomware": 0.0025,
-      "BECType2": 0.0022,
+      "QRCode": 0.0029,
+      "Ransomware": 0.0024,
+      "BECType2": 0.0023,
       "Exploit": 0.0016,
       "BECType4": 0.0002,
-      "Adult": 0.0002,
-      "Fear": 0.0001,
+      "Adult": 0.0001,
+      "Fear": 0,
       "URLReputation": 0
     },
     "arc": {
-      "NONE": 70.659,
-      "PASS": 28.6734,
-      "FAIL": 0.6676
+      "NONE": 70.5577,
+      "PASS": 28.7799,
+      "FAIL": 0.6624
     },
     "dkim": {
-      "PASS": 91.7473,
-      "NONE": 7.5986,
-      "FAIL": 0.6541
+      "PASS": 91.6396,
+      "NONE": 7.6892,
+      "FAIL": 0.6712
     },
     "dmarc": {
-      "PASS": 91.047,
-      "FAIL": 5.5975,
-      "NONE": 3.3554
+      "PASS": 90.9065,
+      "FAIL": 5.7731,
+      "NONE": 3.3203
     },
     "spf": {
-      "PASS": 80.589,
-      "FAIL": 15.314,
-      "NONE": 4.097
+      "PASS": 80.3686,
+      "FAIL": 15.4384,
+      "NONE": 4.193
     }
   },
   "events": [
+    {
+      "id": "hijack-179457",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS265080 (AD TELECOM)",
+      "startDate": "2026-12-25T12:41:07.418",
+      "endDate": "2026-12-25T12:41:07.418",
+      "locations": [
+        "BR",
+        "BR"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:8",
+      "scope": "45.180.35.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179455",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS211251 (A1 Internet BV)",
+      "startDate": "2026-12-25T12:37:30.233",
+      "endDate": "2026-12-25T12:37:30.233",
+      "locations": [
+        "NL",
+        "NL"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:8",
+      "scope": "213.171.70.0/23",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "leak-711105",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS215828 (Tizian Maxime Weigt trading as \"TMW Global Networks\")",
+      "startDate": "2026-12-25T12:36:59",
+      "endDate": "2026-12-25T12:37:00",
+      "locations": [
+        "SI",
+        "AT",
+        "DE"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:2",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711103",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS263946 (HIGH CONNECT REDES DE TELECOMUNICACOES LTDA)",
+      "startDate": "2026-12-25T12:31:58",
+      "endDate": "2026-12-25T12:59:09",
+      "locations": [
+        "BR",
+        "BR",
+        "BR"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:3",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711102",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS140171 (Reis Network Solutions)",
+      "startDate": "2026-12-25T12:31:58",
+      "endDate": "2026-12-25T12:59:09",
+      "locations": [
+        "IN",
+        "IN",
+        "IN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711092",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS215205 (Olimplan sp. z o. o.)",
+      "startDate": "2026-12-25T12:27:06",
+      "endDate": "2026-12-25T12:27:06",
+      "locations": [
+        "PL",
+        "PL",
+        "PL"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711091",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS58495 (PT. PARSAORAN GLOBAL DATATRANS - NAP)",
+      "startDate": "2026-12-25T12:18:28",
+      "endDate": "2026-12-25T12:55:49",
+      "locations": [
+        "ID",
+        "ID",
+        "ID"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:2",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711086",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS20406 (Braslink Network Inc)",
+      "startDate": "2026-12-25T12:15:30",
+      "endDate": "2026-12-25T12:15:30",
+      "locations": [
+        "US",
+        "US",
+        "BR"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711082",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS201986 (Arpinet LLC)",
+      "startDate": "2026-12-25T12:15:15",
+      "endDate": "2026-12-25T12:15:15",
+      "locations": [
+        "GB",
+        "AM",
+        "AM"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711022",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS197603 (Transtema Fiberdata AB)",
+      "startDate": "2026-12-25T12:14:58",
+      "endDate": "2026-12-25T12:14:58",
+      "locations": [
+        "EU",
+        "SE",
+        "SE"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711064",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS262498 (Sudoeste Fibra)",
+      "startDate": "2026-12-25T12:14:33",
+      "endDate": "2026-12-25T12:14:33",
+      "locations": [
+        "BR",
+        "BR",
+        "BR"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:6",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711024",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS203489 (WiMore S.r.l.)",
+      "startDate": "2026-12-25T12:14:08",
+      "endDate": "2026-12-25T12:14:08",
+      "locations": [
+        "IT",
+        "GB",
+        "IT"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711070",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS48728 (Vodafone Qatar P.Q.S.C)",
+      "startDate": "2026-12-25T12:13:50",
+      "endDate": "2026-12-25T12:13:50",
+      "locations": [
+        "AE",
+        "SA",
+        "QA"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711032",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS39824 (JSC Alma Telecommunications)",
+      "startDate": "2026-12-25T12:13:39",
+      "endDate": "2026-12-25T12:13:39",
+      "locations": [
+        "KZ",
+        "KZ",
+        "KZ"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-711019",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS51248 (Host-Telecom.com s.r.o.)",
+      "startDate": "2026-12-25T12:11:57",
+      "endDate": "2026-12-25T12:12:50",
+      "locations": [
+        "US",
+        "GB",
+        "CZ"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "hijack-179453",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS1031 (PEER 1031 LLC)",
+      "startDate": "2026-12-25T12:04:02.135",
+      "endDate": "2026-12-25T12:13:55.643",
+      "locations": [
+        "NULL",
+        "US"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "2607:1640:74::/48",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "leak-710997",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS49056 (Inel Internacional Dooel Kavadarci)",
+      "startDate": "2026-12-25T11:42:37",
+      "endDate": "2026-12-25T12:17:22",
+      "locations": [
+        "MK",
+        "MK",
+        "MK"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-710999",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS200899 (INTERSPACE DOOEL Skopje)",
+      "startDate": "2026-12-25T11:41:53",
+      "endDate": "2026-12-25T11:42:14",
+      "locations": [
+        "SE",
+        "SI",
+        "MK"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-710986",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS327924 (EXCELSIMO NETWORKS LIMITED)",
+      "startDate": "2026-12-25T11:20:23",
+      "endDate": "2026-12-25T11:20:37",
+      "locations": [
+        "ZA",
+        "MU",
+        "NG"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-710981",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS215828 (Tizian Maxime Weigt trading as \"TMW Global Networks\")",
+      "startDate": "2026-12-25T11:18:39",
+      "endDate": "2026-12-25T12:55:43",
+      "locations": [
+        "US",
+        "DE",
+        "DE"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:2",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "hijack-179448",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS5089 (Virgin Media Limited)",
+      "startDate": "2026-12-25T11:16:51.223",
+      "endDate": "2026-12-25T12:10:06.470",
+      "locations": [
+        "GB",
+        "US"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:2",
+      "scope": "82.21.76.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "cc6872d3-608d-4a15-b3d9-eea8700b7fad",
+      "kind": "anomaly",
+      "eventType": "TRAFFIC_ANOMALY",
+      "description": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+      "startDate": "2026-12-25T11:15:00Z",
+      "endDate": null,
+      "locations": [],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "AS",
+      "scope": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+      "linkedUrl": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "hijack-179447",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS36224 (HCL AMERICA INC)",
+      "startDate": "2026-12-25T11:05:04.441",
+      "endDate": "2026-12-25T11:05:04.441",
+      "locations": [
+        "US",
+        "DE"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "185.161.82.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "d53c299a-c6c4-4de4-a9d1-c01c375bb8ad",
+      "kind": "anomaly",
+      "eventType": "TRAFFIC_ANOMALY",
+      "description": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+      "startDate": "2026-12-25T10:45:00Z",
+      "endDate": null,
+      "locations": [],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "AS",
+      "scope": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+      "linkedUrl": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "hijack-179445",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS212895 (Johannes Ernst)",
+      "startDate": "2026-12-25T10:38:34.669",
+      "endDate": "2026-12-25T10:38:34.669",
+      "locations": [
+        "DE",
+        "CH"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:6",
+      "scope": "2a0f:85c1:d37::/48",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "leak-710962",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS140641 (YOTTA NETWORK SERVICES PRIVATE LIMITED)",
+      "startDate": "2026-12-25T10:34:13",
+      "endDate": "2026-12-25T10:35:57",
+      "locations": [
+        "IN",
+        "IN",
+        "IN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "leak-710961",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS45815 (ESDS Software Solution Limited.)",
+      "startDate": "2026-12-25T10:33:49",
+      "endDate": "2026-12-25T10:57:10",
+      "locations": [
+        "IN",
+        "IN",
+        "IN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:2",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "b2410811-4feb-42e6-bbd6-ab84340d125d",
+      "kind": "anomaly",
+      "eventType": "TRAFFIC_ANOMALY",
+      "description": "TELECOM ARGENTINA",
+      "startDate": "2026-12-25T10:30:00Z",
+      "endDate": null,
+      "locations": [],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "AS",
+      "scope": "TELECOM ARGENTINA",
+      "linkedUrl": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "leak-710953",
+      "kind": "bgp_leak",
+      "eventType": "BGP_LEAK",
+      "description": "路由泄漏 AS206446 (CLOUD LEASE Ltd)",
+      "startDate": "2026-12-25T10:19:18",
+      "endDate": "2026-12-25T10:19:18",
+      "locations": [
+        "IL",
+        "IL",
+        "IL"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "type:1",
+      "scope": "prefixes:1",
+      "linkedUrl": null,
+      "status": "ONGOING"
+    },
+    {
+      "id": "hijack-179437",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS12586 (GHOSTnet GmbH)",
+      "startDate": "2026-12-25T09:50:50.391",
+      "endDate": "2026-12-25T09:50:50.391",
+      "locations": [
+        "DE",
+        "US"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:2",
+      "scope": "5.175.229.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179436",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS199163 (DATAGROUP Operations GmbH)",
+      "startDate": "2026-12-25T09:50:44.874",
+      "endDate": "2026-12-25T09:50:44.874",
+      "locations": [
+        "DE",
+        "DE"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:2",
+      "scope": "185.121.68.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179438",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS16276 (OVH SAS)",
+      "startDate": "2026-12-25T09:50:44.864",
+      "endDate": "2026-12-25T09:50:44.864",
+      "locations": [
+        "FR",
+        "DE"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:12",
+      "scope": "5.231.88.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179435",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS59011 (Beijing Yunlin Network Technology Co.,Ltd.)",
+      "startDate": "2026-12-25T09:44:59.057",
+      "endDate": "2026-12-25T10:16:27.759",
+      "locations": [
+        "CN",
+        "CN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:8",
+      "scope": "110.40.14.0/23, 110.40.16.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179433",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS4538 (China Education and Research Network Center)",
+      "startDate": "2026-12-25T09:29:09.913",
+      "endDate": "2026-12-25T10:39:35.022",
+      "locations": [
+        "CN",
+        "CN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "103.252.172.0/22",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179431",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS30943 (ZAO Web Hosting)",
+      "startDate": "2026-12-25T08:55:58.566",
+      "endDate": "2026-12-25T08:55:58.743",
+      "locations": [
+        "RU",
+        "RU"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:8",
+      "scope": "185.67.164.0/24, 185.67.165.0/24, 185.67.166.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179428",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS40676 (Psychz Networks)",
+      "startDate": "2026-12-25T08:48:53.733",
+      "endDate": "2026-12-25T09:03:13.106",
+      "locations": [
+        "US",
+        "CN"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:8",
+      "scope": "209.92.177.0/24, 209.92.179.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179429",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS12668 (LLC \"KomTehCentr\")",
+      "startDate": "2026-12-25T08:48:09.342",
+      "endDate": "2026-12-25T10:19:29.268",
+      "locations": [
+        "RU",
+        "RU"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "91.199.26.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179430",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS41465 (Limited Liability Company VolgoGazTelecom)",
+      "startDate": "2026-12-25T08:48:08.313",
+      "endDate": "2026-12-25T08:48:08.351",
+      "locations": [
+        "RU",
+        "RU"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "194.190.143.0/24, 194.226.136.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179421",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS57494 (Adman LLC)",
+      "startDate": "2026-12-25T07:34:24.148",
+      "endDate": "2026-12-25T08:21:50.775",
+      "locations": [
+        "RU",
+        "RU"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "82.147.80.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179419",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS51408 (OOO Sirius-Project)",
+      "startDate": "2026-12-25T07:19:38.640",
+      "endDate": "2026-12-25T07:19:59.463",
+      "locations": [
+        "RU",
+        "RU"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:12",
+      "scope": "62.76.74.0/24, 62.76.75.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "hijack-179418",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS49556 (Web Dadeh Paydar Co (Ltd))",
+      "startDate": "2026-12-25T07:05:59.318",
+      "endDate": "2026-12-25T07:05:59.318",
+      "locations": [
+        "NULL",
+        "IR"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:4",
+      "scope": "85.8.232.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "0e403c6b-3d15-4a06-aaee-4d852aa8aab5",
+      "kind": "anomaly",
+      "eventType": "TRAFFIC_ANOMALY",
+      "description": "SKYBB-AS-AP",
+      "startDate": "2026-12-25T06:45:00Z",
+      "endDate": null,
+      "locations": [],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "AS",
+      "scope": "SKYBB-AS-AP",
+      "linkedUrl": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "hijack-179414",
+      "kind": "bgp_hijack",
+      "eventType": "BGP_HIJACK",
+      "description": "疑似劫持 AS56913 (CoChen Technology LTD.)",
+      "startDate": "2026-12-25T06:21:57.301",
+      "endDate": "2026-12-25T06:21:57.301",
+      "locations": [
+        "NULL",
+        "US"
+      ],
+      "locationNames": [],
+      "outageCause": null,
+      "outageType": "confidence:10",
+      "scope": "84.75.217.0/24",
+      "linkedUrl": null,
+      "status": "ACTIVE"
+    },
     {
       "id": "hijack-179409",
       "kind": "bgp_hijack",
@@ -1009,656 +1851,6 @@
       "outageCause": null,
       "outageType": "confidence:12",
       "scope": "45.65.56.0/23",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "leak-710666",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS15191 (Western Independent Networks, Inc.)",
-      "startDate": "2026-12-25T04:38:09",
-      "endDate": "2026-12-25T04:38:56",
-      "locations": [
-        "US",
-        "US",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:7",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710661",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS48957 (Joint Ukrainian American Enterprise \"Telecommunications Resource Center\" ltd)",
-      "startDate": "2026-12-25T04:16:54",
-      "endDate": "2026-12-25T04:16:54",
-      "locations": [
-        "US",
-        "UA",
-        "UA"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710660",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS139648 (CloudNX)",
-      "startDate": "2026-12-25T04:12:34",
-      "endDate": "2026-12-25T04:12:34",
-      "locations": [
-        "HK",
-        "KR",
-        "KR"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710659",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS138965 (Streamtech Systems Technologies Inc.)",
-      "startDate": "2026-12-25T04:01:49",
-      "endDate": "2026-12-25T04:01:49",
-      "locations": [
-        "HK",
-        "PH",
-        "PH"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710654",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS12252 (America Movil Peru S.A.C.)",
-      "startDate": "2026-12-25T03:53:33",
-      "endDate": "2026-12-25T03:54:23",
-      "locations": [
-        "US",
-        "PE",
-        "ES"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710651",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS328718 (ANYCONNECT- Tecnologias e Telecomunicações S.A)",
-      "startDate": "2026-12-25T03:42:04",
-      "endDate": "2026-12-25T03:46:04",
-      "locations": [
-        "AO",
-        "AO",
-        "AO"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "hijack-179408",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS2764 (AAPT Limited)",
-      "startDate": "2026-12-25T03:35:33.338",
-      "endDate": "2026-12-25T03:35:33.338",
-      "locations": [
-        "AU",
-        "AU"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:8",
-      "scope": "103.126.168.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179407",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS203061 (UAB code200)",
-      "startDate": "2026-12-25T03:25:49.459",
-      "endDate": "2026-12-25T03:25:49.459",
-      "locations": [
-        "LT",
-        "DE"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:2",
-      "scope": "91.204.48.0/23",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179405",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS201776 (Miranda-Media Ltd)",
-      "startDate": "2026-12-25T03:18:31.487",
-      "endDate": "2026-12-25T03:33:30.631",
-      "locations": [
-        "RU",
-        "UA"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:12",
-      "scope": "195.69.200.0/22",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179404",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS213058 (Private Internet Hosting LTD)",
-      "startDate": "2026-12-25T03:14:03.473",
-      "endDate": "2026-12-25T03:14:03.473",
-      "locations": [
-        "RU",
-        "IN"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:8",
-      "scope": "155.117.157.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179403",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS50845 (VeriFone Systems France SAS)",
-      "startDate": "2026-12-25T02:46:32.137",
-      "endDate": "2026-12-25T03:38:46.243",
-      "locations": [
-        "FR",
-        "DE"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:4",
-      "scope": "194.54.0.0/24, 194.54.1.0/24, 194.54.2.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "leak-710639",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS25145 (TEKNOTEL TELEKOMUNIKASYON SANAYI VE TICARET A.S.)",
-      "startDate": "2026-12-25T02:36:19",
-      "endDate": "2026-12-25T02:36:34",
-      "locations": [
-        "TR",
-        "TR",
-        "TR"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710638",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS3255 (State Enterprise Scientific and Telecommunication Centre \"Ukrainian Academic and Research Network\" of the Institute for Condensed Matter Physics of the National Academy of Science of Ukraine (UARNet))",
-      "startDate": "2026-12-25T02:20:17",
-      "endDate": "2026-12-25T02:20:17",
-      "locations": [
-        "US",
-        "UA",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710637",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS3255 (State Enterprise Scientific and Telecommunication Centre \"Ukrainian Academic and Research Network\" of the Institute for Condensed Matter Physics of the National Academy of Science of Ukraine (UARNet))",
-      "startDate": "2026-12-25T02:20:15",
-      "endDate": "2026-12-25T02:20:18",
-      "locations": [
-        "UA",
-        "US",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710636",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS57814 (Cloud 9 Ltd.)",
-      "startDate": "2026-12-25T02:10:38",
-      "endDate": "2026-12-25T02:10:38",
-      "locations": [
-        "GB",
-        "GE",
-        "GE"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710634",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS136975 (Next Tier Trading Company Limited)",
-      "startDate": "2026-12-25T01:49:45",
-      "endDate": "2026-12-25T01:49:45",
-      "locations": [
-        "US",
-        "TH",
-        "MM"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "hijack-179401",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS209533 (iFog GmbH)",
-      "startDate": "2026-12-25T01:29:58.950",
-      "endDate": "2026-12-25T01:29:58.950",
-      "locations": [
-        "CH",
-        "DE"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:6",
-      "scope": "2a0f:85c1:d37::/48",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "leak-710627",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS208821 (DURU INTERNET VE BILISIM TEKNOLOJILERI SANAYI TICARET LIMITED SIRKETI)",
-      "startDate": "2026-12-25T01:22:23",
-      "endDate": "2026-12-25T02:37:49",
-      "locations": [
-        "TR",
-        "TR",
-        "TR"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:4",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "hijack-179400",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS58553 (PT 3D Tech)",
-      "startDate": "2026-12-25T01:02:36.078",
-      "endDate": "2026-12-25T03:15:35.714",
-      "locations": [
-        "ID",
-        "ID"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:8",
-      "scope": "103.162.114.0/23, 103.162.238.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "leak-710619",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS64049 (Reliance Jio Infocomm Pte.Ltd)",
-      "startDate": "2026-12-25T00:47:23",
-      "endDate": "2026-12-25T02:39:21",
-      "locations": [
-        "US",
-        "US",
-        "SG"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:5",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "hijack-179399",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS7552 (Viettel Group)",
-      "startDate": "2026-12-25T00:31:16.449",
-      "endDate": "2026-12-25T01:17:29.245",
-      "locations": [
-        "VN",
-        "VN"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:12",
-      "scope": "2001:df0:6480::/48",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179396",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS136725 (Chen Jitong)",
-      "startDate": "2026-12-25T00:23:32.346",
-      "endDate": "2026-12-25T00:23:32.346",
-      "locations": [
-        "CN",
-        "NO"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:8",
-      "scope": "82.29.98.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "leak-710599",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS11172 (Alestra, S. de R.L. de C.V.)",
-      "startDate": "2026-12-25T00:14:56",
-      "endDate": "2026-12-25T00:14:56",
-      "locations": [
-        "SE",
-        "MX",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710598",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS269335 (SUPORT TELECOM LTDA)",
-      "startDate": "2026-12-25T00:10:24",
-      "endDate": "2026-12-25T01:51:31",
-      "locations": [
-        "US",
-        "BR",
-        "BR"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710602",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS29614 (Ghana Telecommunications Company Limited)",
-      "startDate": "2026-12-25T00:05:20",
-      "endDate": "2026-12-25T04:07:01",
-      "locations": [
-        "PT",
-        "GH",
-        "AO"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "hijack-179391",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS44559 (IT HOSTLINE LTD)",
-      "startDate": "2026-12-24T23:30:40.476",
-      "endDate": "2026-12-25T02:49:37.644",
-      "locations": [
-        "IL",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:10",
-      "scope": "23.230.88.0/24, 23.230.113.0/24, 23.230.153.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "leak-710580",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS9038 (Batelco Jordan)",
-      "startDate": "2026-12-24T23:04:31",
-      "endDate": "2026-12-24T23:05:07",
-      "locations": [
-        "US",
-        "US",
-        "JO"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "hijack-179385",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS21859 (Zenlayer Inc)",
-      "startDate": "2026-12-24T22:27:50.399",
-      "endDate": "2026-12-24T22:29:21.589",
-      "locations": [
-        "US",
-        "GB"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:4",
-      "scope": "103.249.105.0/24, 202.58.107.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "leak-710570",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS209625 (Redcluster LTD)",
-      "startDate": "2026-12-24T22:27:19",
-      "endDate": "2026-12-25T04:32:52",
-      "locations": [
-        "SE",
-        "BG",
-        "CY"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710567",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS264120 (G20 Telecomunicacoes Ltda)",
-      "startDate": "2026-12-24T22:02:28",
-      "endDate": "2026-12-24T22:07:22",
-      "locations": [
-        "BR",
-        "BR",
-        "BR"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:1",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "leak-710565",
-      "kind": "bgp_leak",
-      "eventType": "BGP_LEAK",
-      "description": "路由泄漏 AS9927 (PhilCom Corporation)",
-      "startDate": "2026-12-24T21:51:38",
-      "endDate": "2026-12-24T21:51:43",
-      "locations": [
-        "PH",
-        "HK",
-        "PH"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "type:1",
-      "scope": "prefixes:2",
-      "linkedUrl": null,
-      "status": "ONGOING"
-    },
-    {
-      "id": "hijack-179384",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS41439 (Mobitel sh.p.k.)",
-      "startDate": "2026-12-24T21:06:50.688",
-      "endDate": "2026-12-24T21:07:16.973",
-      "locations": [
-        "AL",
-        "AL"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:4",
-      "scope": "2a04:49c0::/32",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179383",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS9198 (JSC Kazakhtelecom)",
-      "startDate": "2026-12-24T20:25:38.460",
-      "endDate": "2026-12-24T20:25:38.460",
-      "locations": [
-        "KZ",
-        "KZ"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:4",
-      "scope": "212.154.178.0/24, 212.154.196.0/22, 212.154.200.0/22",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179381",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS398781 (OCULUS NETWORKS INC)",
-      "startDate": "2026-12-24T19:45:00.955",
-      "endDate": "2026-12-24T19:45:00.955",
-      "locations": [
-        "US",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:8",
-      "scope": "188.240.83.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179380",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS5650 (Frontier Communications of America, Inc.)",
-      "startDate": "2026-12-24T19:31:42.878",
-      "endDate": "2026-12-25T02:45:23.210",
-      "locations": [
-        "US",
-        "DE"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:10",
-      "scope": "62.144.50.0/24",
       "linkedUrl": null,
       "status": "ACTIVE"
     },
@@ -1680,78 +1872,6 @@
       "scope": null,
       "linkedUrl": null,
       "status": "UNVERIFIED"
-    },
-    {
-      "id": "hijack-179379",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS211251 (A1 Internet BV)",
-      "startDate": "2026-12-24T18:57:58.927",
-      "endDate": "2026-12-24T18:57:58.927",
-      "locations": [
-        "NL",
-        "NL"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:8",
-      "scope": "213.171.70.0/23",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179378",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS55803 (Hostopia Australia Web Pty Ltd)",
-      "startDate": "2026-12-24T18:38:27.545",
-      "endDate": "2026-12-24T18:38:27.545",
-      "locations": [
-        "AU",
-        "GB"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:2",
-      "scope": "203.24.117.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179376",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS6453 (TATA COMMUNICATIONS (AMERICA) INC)",
-      "startDate": "2026-12-24T18:29:41.402",
-      "endDate": "2026-12-24T18:30:15.733",
-      "locations": [
-        "US",
-        "BH"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:12",
-      "scope": "193.188.123.0/24",
-      "linkedUrl": null,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "hijack-179368",
-      "kind": "bgp_hijack",
-      "eventType": "BGP_HIJACK",
-      "description": "疑似劫持 AS7381 (BroadbandONE, LLC)",
-      "startDate": "2026-12-24T17:04:09.134",
-      "endDate": "2026-12-24T17:35:02.054",
-      "locations": [
-        "US",
-        "US"
-      ],
-      "locationNames": [],
-      "outageCause": null,
-      "outageType": "confidence:4",
-      "scope": "66.45.100.0/23",
-      "linkedUrl": null,
-      "status": "ACTIVE"
     },
     {
       "id": "b154f64d-f989-4976-98a3-aadae73ab6a4",
